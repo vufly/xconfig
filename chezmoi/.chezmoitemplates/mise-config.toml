@@ -26,6 +26,10 @@ zellij = "github:zellij-org/zellij"
 
 [settings]
 minimum_release_age = "0h" # default is 24h
+[settings.aqua]
+# Backport the Bitwarden recipe for bw-bit-* assets (CLI 2026.11.0+).
+# Remove once all machines run mise with aquaproj/aqua-registry#64947 bundled.
+registries = ["https://raw.githubusercontent.com/aquaproj/aqua-registry/e868bf21606d30c67798750e7894ec4a915cf0be/pkgs/bitwarden/clients/registry.yaml"]
 [settings.npm]
 package_manager = "pnpm"
 [settings.cargo]
