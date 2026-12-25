@@ -1,5 +1,6 @@
 {
   "enabled": true,
   "model": "cliproxyapi/gpt-6-luna",
+  "maxTokens": 512,
   "refreshTurns": 5
 }
