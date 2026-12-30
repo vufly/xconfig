@@ -20,7 +20,7 @@ function choco {
             Import-Module $ChocolateyProfile
         }
     }
-    Microsoft.PowerShell.Core\Invoke-Expression ("choco " + ($args -join ' '))
+    & choco.exe @args
 }
 
 if ($isInteractive) {
