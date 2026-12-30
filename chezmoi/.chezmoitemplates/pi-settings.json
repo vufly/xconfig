@@ -10,6 +10,7 @@
   "npm:pi-pigment"
   "npm:pi-web-access"
   "npm:pi-title"
+  "npm:pi-wakatime"
 -}}
 {{- $defaultTools := list
   "+grep"
