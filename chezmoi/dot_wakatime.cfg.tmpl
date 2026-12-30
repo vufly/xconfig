@@ -1,0 +1,3 @@
+[settings]
+api_url = http://wakapi.192.168.8.210.sslip.io/api
+api_key = {{ if lookPath "bw" }}{{ (bitwarden "item" "Wakapi Homelab").notes }}{{ end }}
