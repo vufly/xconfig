@@ -4,6 +4,7 @@ pane_default = "Workspace"
 
 [tui]
 single_click_action = true
+workspace_focus = "auto"
 
 [tui.tree]
 # Tmux-like #{variable}, #{?condition,yes,no}, and #[fg=color,bg=color,bold].
