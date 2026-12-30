@@ -18,6 +18,16 @@ Host uidev
   HostName 10.90.1.209
   IdentityFile ~/.ssh/id_ed25519
 
+Host pve
+  HostName 192.168.8.200
+  User root
+  IdentityFile ~/.ssh/id_ed25519
+
+Host dokploy
+  HostName 192.168.8.210
+  User debian
+  IdentityFile ~/.ssh/id_ed25519
+
 Host *
   AddKeysToAgent yes
   IdentityFile ~/.ssh/id_ed25519
